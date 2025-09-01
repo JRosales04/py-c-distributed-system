@@ -71,12 +71,13 @@ p2p-dss/
 
 ## :link: Dependencias
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=c,python,bash&theme=dark&titles=true"/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=c,python,bash,cmake&theme=dark&titles=true"/>
 
 ## :pencil: Requisitos
 
 - gcc v13.3.0
 - python v3.12.3
+- cmake v3.28.3
 
 ## :inbox_tray: Instalación y uso
 
